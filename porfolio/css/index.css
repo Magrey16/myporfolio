@@ -65,7 +65,7 @@ main,
 
 .main__papa {
   width: 100%;
-  padding: 2.5rem 0;
+  padding: 2.5rem clamp(1.25rem, 4vw, 2rem);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -74,7 +74,7 @@ main,
 .div__papa--title {
   text-align: left;
   width: 100%;
-  max-width: 615px;
+  max-width: 38.4375rem;
   margin-bottom: 1rem;
 }
 
@@ -83,28 +83,60 @@ main,
   color: #000;
   letter-spacing: 0.25em;
   margin-bottom: 0.6rem;
-  font-family: var(--font-secundaria)
+  font-family: var(--font-secundaria);
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  letter-spacing: clamp(0.1em, 0.25em, 0.25em);
+  word-break: break-word;
+}
+
+#texto-animado {
+  font-family: monospace;
+  display: inline;
+}
+
+#texto-animado::after {
+  content: "";
+  display: inline-block;
+  width: .125rem;
+  height: 0.95em;
+  background-color: black;
+  margin-left: .125rem;
+  vertical-align: -0.1em;
+  animation: parpadeo 0.9s infinite;
+}
+
+@keyframes parpadeo {
+
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
 }
 
 .subtitle {
   font-size: 0.72rem;
-  font-weight: 300;
+  font-weight: 700;
   color: var(--color-letras);
   letter-spacing: 0.08em;
   line-height: 1.5;
-  max-width: 550px;
+  max-width: 34.375rem;
+  margin-top: .625rem;
 }
 
 .escritorio__principal {
   width: 100%;
-  max-width: 620px;
+  max-width: 38.75rem;
   margin-bottom: 2rem;
 }
 
 .escritorio__image {
   width: 100%;
   height: auto;
-    display: block;
+  display: block;
 }
 
 /* aqui empieza proyecto */
@@ -118,7 +150,7 @@ main,
 }
 
 .projet__container {
-  max-width: 1050px;
+  max-width: 65.625rem;
   margin-inline: auto;
   display: flex;
   flex-direction: column;
@@ -132,21 +164,13 @@ main,
   text-align: justify;
 }
 
-.projet__title {
-  margin: 0;
-  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
-  font-weight: 900;
-  letter-spacing: 0.2em;
-  font-family: var(--font-secundaria);
-}
-
 .projet__description {
   margin: 0;
   font-size: clamp(0.75rem, 0.95vw, 0.88rem);
   line-height: 1.65;
   letter-spacing: 0.06em;
   font-weight: 500;
-  max-width: 1050px;
+  max-width: 65.625rem;
 }
 
 .projet__details {
@@ -157,13 +181,13 @@ main,
 
 .projet__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(max(200px, 100% / 3 - 1.5rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(max(12.5rem, 100% / 3 - 1.5rem), 1fr));
   gap: clamp(0.85rem, 1.8vw, 1.25rem);
 }
 
 .info-card {
-  border: 3px solid var(--color-border);
-  border-radius: clamp(20px, 3vw, 30px);
+  border: .1875rem solid var(--color-border);
+  border-radius: clamp(1.25rem, 3vw, 1.875rem);
   padding-block: clamp(1rem, 2vw, 1.4rem);
   padding-inline: clamp(1rem, 2.2vw, 1.75rem);
   display: flex;
@@ -172,7 +196,7 @@ main,
   justify-content: center;
   text-align: center;
   gap: clamp(0.4rem, 0.8vw, 0.7rem);
-  min-height: 95px;
+  min-height: 5.9375rem;
 }
 
 .info-card--full {
@@ -199,8 +223,8 @@ main,
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 40px;
-  padding: 40px 20px;
+  gap: 2.5rem;
+  padding: 2.5rem 1.25rem;
 }
 
 .item {
@@ -219,23 +243,23 @@ main,
   display: flex;
   flex-direction: row;
   justify-content: center;
-  gap: 20px;
+  gap: 1.25rem;
   width: 100%;
-  max-width: 1000px;
+  max-width: 62.5rem;
   flex-wrap: wrap;
 }
 
 .div__item--desktop {
-  max-width: 1000px;
+  max-width: 62.5rem;
 }
 
 .div__item--banner {
-  max-width: 600px;
+  max-width: 37.5rem;
 }
 
 .div__item--mobile {
-  flex: 1 1 250px;
-  max-width: 300px;
+  flex: 1 1 15.625rem;
+  max-width: 18.75rem;
 }
 
 /* aqui empieza sobre mi */
@@ -248,48 +272,48 @@ main,
   justify-content: center;
   margin-left: auto;
   margin-inline: auto;
-  padding: 0 clamp(16px, 3vw, 32px);
+  padding: 0 clamp(1rem, 3vw, 2rem);
 }
 
 .about {
   width: 100%;
-  max-width: 1100px;
+  max-width: 68.75rem;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: clamp(24px, 4vw, 48px);
+  gap: clamp(1.5rem, 4vw, 3rem);
   margin: 0 auto;
 }
 
 .about__media {
-  flex: 1 1 min(100%, 280px);
-  max-width: 400px;
+  flex: 1 1 min(100%, 17.5rem);
+  max-width: 25rem;
   display: flex;
   justify-content: center;
 }
 
 .about__image {
   width: 100%;
-  max-width: 380px;
+  max-width: 23.75rem;
   height: auto;
   display: block;
-  border-radius: 25px;
+  border-radius: 1.5625rem;
   object-fit: cover;
 }
 
 .about__card {
-  flex: 2 1 min(100%, 320px);
-  max-width: 580px;
-  border: 3px solid var(--color-border);
-  border-radius: clamp(24px, 4vw, 42px);
-  padding: clamp(20px, 4vw, 38px) clamp(18px, 3.5vw, 35px);
+  flex: 2 1 min(100%, 20rem);
+  max-width: 36.25rem;
+  border: .1875rem solid var(--color-border);
+  border-radius: clamp(1.5rem, 4vw, 2.625rem);
+  padding: clamp(1.25rem, 4vw, 2.375rem) clamp(1.125rem, 3.5vw, 2.1875rem);
   display: flex;
   flex-direction: column;
 }
 
 .about__paragraph {
-  font-size: clamp(12.5px, 1.2vw, 14px);
+  font-size: clamp(.7813rem, 1.2vw, .875rem);
   line-height: 1.65;
   letter-spacing: 0.06em;
   color: var(--color-letras);
@@ -305,7 +329,7 @@ main,
   font-weight: 800;
   letter-spacing: clamp(0.15em, 0.4vw, 0.35em);
   text-transform: uppercase;
-  margin: 0 0 clamp(2rem, 2vw, 3.5rem);
+  margin: 0 0 clamp(1rem, 2vw, 3.5rem);
   text-align: center;
   font-family: var(--font-secundaria);
 }
@@ -316,15 +340,7 @@ main,
   justify-content: center;
   gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 2.5vw, 2rem);
   width: 100%;
-  max-width: 900px;
-}
-
-.technologies__grid .tech-card:nth-child(5) {
-  grid-column: 2;
-}
-
-.technologies__grid .tech-card:nth-child(6) {
-  grid-column: 3;
+  max-width: 56.25rem;
 }
 
 .tech-card {
@@ -332,9 +348,9 @@ main,
   flex-direction: column;
   align-items: center;
   gap: 1rem;
-  flex: 1 1 clamp(130px, 18vw, 180px);
-  max-width: 180px;
-  min-width: 120px;
+  flex: 1 1 clamp(8.125rem, 18vw, 11.25rem);
+  max-width: 11.25rem;
+  min-width: 7.5rem;
 }
 
 .card__name {
@@ -358,7 +374,7 @@ main,
   justify-content: center;
   padding: clamp(1rem, 12%, 1.5rem);
   box-sizing: border-box;
-  box-shadow: 0 10px 20px -8px var(--color-sombra-cad);
+  box-shadow: 0 .625rem 1.25rem -0.5rem var(--color-sombra-cad);
 }
 
 .card__image {
@@ -387,13 +403,12 @@ main,
 
 .contact {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
   padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem);
-  box-sizing: border-box;
   display: flex;
-  flex-direction: row;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
   gap: clamp(1.5rem, 4vw, 3rem);
 }
 
@@ -405,8 +420,8 @@ main,
 }
 
 .card {
-  border: 3px solid var(--color-border);
-  border-radius: clamp(20px, 3vw, 32px);
+  border: .1875rem solid var(--color-border);
+  border-radius: clamp(1.25rem, 3vw, 2rem);
   padding: clamp(1.5rem, 3vw, 2.5rem);
   background-color: transparent;
 }
@@ -452,12 +467,12 @@ main,
 .contact-form__input,
 .contact-form__textarea {
   width: 100%;
-  border: 1.5px solid var(--color-border);
-  border-radius: 12px;
+  border: .0938rem solid var(--color-border);
+  border-radius: .75rem;
   padding: 0.65rem 0.85rem;
   font-family: inherit;
   font-size: 0.95rem;
-  color: var(--color-card);
+  color: var(--color-nav-title-hover);
   outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
   background-color: transparent;
@@ -476,9 +491,9 @@ main,
 }
 
 .contact-form__button {
-  width: min(100%, 200px);
-  border: 3px solid var(--color-border);
-  border-radius: 10px;
+  width: min(100%, 12.5rem);
+  border: .1875rem solid var(--color-border);
+  border-radius: .625rem;
   padding: 0.5rem 1.75rem;
   font-family: inherit;
   font-size: 0.9rem;
@@ -501,7 +516,7 @@ main,
 
 .contact-map__wrapper {
   width: 100%;
-  border-radius: clamp(16px, 2.5vw, 24px);
+  border-radius: clamp(1rem, 2.5vw, 1.5rem);
   overflow: hidden;
 
 }
@@ -509,7 +524,24 @@ main,
 .contact-map__iframe {
   width: 100%;
   height: 100%;
-  min-height: clamp(300px, 40vh, 450px);
+  min-height: clamp(18.75rem, 40vh, 28.125rem);
   border: none;
   display: block;
+}
+
+@media (min-width: 48rem) {
+
+  /* 768px: en tablet/PC se ponen lado a lado */
+  .contact {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: 37.5rem) {
+
+  .projet__div,
+  .about__paragraph {
+    text-align: left;
+  }
 }
