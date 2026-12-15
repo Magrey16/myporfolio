@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:type" content="websites">
+    <meta property="og:type" content="website">
     <meta property="og:title" content="Tecnologías | El escritorio de Osca">
-    <meta property="og:description" content="Herramientas de diseño, prototipado y desarrollo front-end con las que trabajo.">
+    <meta property="og:description"
+        content="Herramientas de diseño, prototipado y desarrollo front-end con las que trabajo.">
     <meta property="og:image" content="assets/images/flores1.png">
     <meta property="og:url" content="https://myoscarina.com/tecnologia.html">
     <!-- ya despues acomodar como deberia de ser los open graph -->
@@ -21,11 +22,18 @@
 
     <header class="nav">
         <div class="nav__brand">
-            <img src="assets/images/flores1.png" loading="lazy" alt="Logo" class="nav__icon">
+            <img src="assets/images/flores1.png" alt="Logo" loading="lazy" class="nav__icon">
             <span class="nav__logo-text">MYPORFOLIOUX/UI</span>
         </div>
-        <nav>
-            <ul class="nav__menu">
+
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__bar"></span>
+            <span class="nav__bar"></span>
+            <span class="nav__bar"></span>
+        </button>
+
+        <nav class="nav__wrapper">
+            <ul class="nav__menu" id="nav-menu">
                 <li class="nav__item">
                     <a href="index.html" class="nav__link">HOME</a>
                 </li>
@@ -54,7 +62,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">FIGMA</h2>
                     <div class="card__badge">
-                        <img src="assets/images/figma.png" loading="lazy" alt="Figma" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/figma.png" type="image/png">
+                            <img src="assets/images/figma.png" alt="Figma" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -68,7 +79,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">ILLUSTRATOR</h2>
                     <div class="card__badge">
-                        <img src="assets/images/ilustrador.png" loading="lazy" alt="Adobe Illustrator" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/ilustrador.png" type="image/png">
+                            <img src="assets/images/ilustrador.png" alt="Adobe Illustrator" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -82,7 +96,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">PHOTOSHOP</h2>
                     <div class="card__badge">
-                        <img src="assets/images/photoshop.png" loading="lazy" alt="Adobe Photoshop" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/photoshop.png" type="image/png">
+                            <img src="assets/images/photoshop.png" alt="Adobe Photoshop" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -96,7 +113,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">PREMIERE</h2>
                     <div class="card__badge">
-                        <img src="assets/images/premiere.png" loading="lazy" alt="Adobe Premiere" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/premiere.png" type="image/png">
+                            <img src="assets/images/premiere.png" alt="Adobe Premiere" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -110,7 +130,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">ADOBE XD</h2>
                     <div class="card__badge">
-                        <img src="assets/images/xd.png" loading="lazy" alt="Adobe XD" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/xd.png" type="image/png">
+                            <img src="assets/images/xd.png" alt="Adobe XD" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -124,7 +147,10 @@
                 <article class="tech-card">
                     <h2 class="card__name">TRELLO</h2>
                     <div class="card__badge">
-                        <img src="assets/images/trello.png" loading="lazy" alt="Trello" class="card__image"/>
+                        <picture>
+                            <source srcset="assets/images/trello.png" type="image/png">
+                            <img src="assets/images/trello.png" alt="Trello" class="card__image">
+                        </picture>
                     </div>
                     <div class="card__rating">
                         <span class="tech-card__star tech-card__star--filled">★</span>
@@ -135,23 +161,34 @@
                     </div>
                 </article>
             </div>
-        </div>
     </main>
 
     <footer class="footer__papa">
         <span class="footer__title">ESTOY DISPONIBLE AHORA!!</span>
         <div class="footer__div">
 
-            <a href="https://www.instagram.com/magre.moth/" target="_blank" rel="noopener noreferrer">
-                <img src="assets/images/instagram.png" loading="lazy" alt="instagram" class="icon-link">
+            <a href="https://www.instagram.com/magre.moth/" target="_blank" rel="noopener noreferrer"
+                title="Visitar mi perfil de Instagram">
+                <picture>
+                    <source srcset="assets/images/instagram.png" loading="lazy" alt="instagram" class="icon-link">
+                    <img src="assets/images/instagram.png" loading="lazy" alt="instagram" class="icon-link">
+                </picture>
             </a>
 
-            <a href="https://www.linkedin.com/in/magreyt/" target="_blank" rel="noopener noreferrer">
-                <img src="assets/images/linkedin.png" loading="lazy" alt="linkedin" class="icon-link">
+            <a href="https://www.linkedin.com/in/magreyt/" target="_blank" rel="noopener noreferrer"
+                title="Visitar mi perfil de LinkedIn">
+                <picture>
+                    <source srcset="assets/images/linkedin.png" loading="lazy" alt="linkedin" class="icon-link">
+                    <img src="assets/images/linkedin.png" loading="lazy" alt="linkedin" class="icon-link">
+                </picture>
             </a>
 
-            <a href="https://www.behance.net/magreytousaintte" target="_blank" rel="noopener noreferrer">
-                <img src="assets/images/behance.png" loading="lazy" alt="behance" class="icon-link">
+            <a href="https://www.behance.net/magreytousaintte" target="_blank" rel="noopener noreferrer"
+                title="Visitar mi portafolio en Behance">
+                <picture>
+                    <source srcset="assets/images/behance.png" loading="lazy" alt="behance" class="icon-link">
+                    <img src="assets/images/behance.png" loading="lazy" alt="behance" class="icon-link">
+                </picture>
             </a>
 
         </div>
