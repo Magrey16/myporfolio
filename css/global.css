@@ -10,6 +10,8 @@
     --color-sombra-cad: #d7c0ed;
     --color-border-focus: #8b6baf;
     --color-button-hover: #795191;
+    --carrusel-color: #bc8ce9;
+    --color-sombra-blur: #FFFFFF15;
 
     /* Tipografías */
     --font-primaria: 'questrial', sans-serif;
@@ -262,7 +264,7 @@ main {
         border-radius: 1.75rem;
         padding: 1.25rem;
         gap: 0.75rem;
-        z-index: 100;
+        z-index: 60;
     }
 
     .nav__menu.is-open {
@@ -310,7 +312,7 @@ main {
     width: .75rem;
     height: .75rem;
     pointer-events: none;
-    z-index: 9999;
+    z-index: 99;
     background-color: var(--sparkle-color, #6e51c5);
     clip-path: polygon(50% 0%, 63% 37%, 100% 50%, 63% 63%,
             50% 100%, 37% 63%, 0% 50%, 37% 37%);
@@ -327,4 +329,59 @@ main {
         opacity: 0;
         transform: translate(calc(-50% + var(--end-x)), calc(-50% + var(--end-y))) scale(1.1) rotate(90deg);
     }
+}
+
+/* keyframes para animaciones globales */
+
+@keyframes techTitleIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes techCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tabTitleIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes techStarPop {
+  from {
+    opacity: 0;
+    transform: scale(0) rotate(-20deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes techFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
 }
