@@ -26,6 +26,10 @@
     font-family: var(--font-primaria);
 }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     background-color: var(--color-fondo);
     color: var(--color-letras);
@@ -53,12 +57,16 @@ main {
 
 .nav {
     width: 100%;
-    padding: 0.8rem clamp(1rem, 2.5vw, 2rem);
+    padding: 0.8rem clamp(0.75rem, 2.5%, 2rem);
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: nowrap;
     gap: 0.75rem;
+    position: sticky;
+    top: 0;
+    z-index: 70;
+    background-color: var(--color-fondo);
 }
 
 .nav__brand {
@@ -69,8 +77,9 @@ main {
 }
 
 .nav__icon {
-    font-size: clamp(1.25rem, 4vw, 1.5rem);
+    width: clamp(1.5rem, 3vw, 2rem);
     height: auto;
+    display: block;
 }
 
 .nav__logo-text {
@@ -78,6 +87,7 @@ main {
     font-weight: 700;
     color: var(--color-button-hover);
     letter-spacing: 0.10em;
+    white-space: nowrap;
 }
 
 .nav__menu {
@@ -86,6 +96,8 @@ main {
     align-items: center;
     flex-wrap: nowrap;
     gap: clamp(0.35rem, 1vw, 0.85rem);
+    margin: 0;
+    padding: 0;
 }
 
 .nav__link {
@@ -93,9 +105,9 @@ main {
     background-color: var(--color-button-nav);
     color: var(--color-letras-button);
     text-decoration: none;
-    font-size: clamp(0.65rem, 1.1vw, 0.75rem);
+    font-size: clamp(0.65rem, 1vw, 0.75rem);
     font-weight: 700;
-    padding: 0.45rem clamp(0.65rem, 1.4vw, 1.1rem);
+    padding: 0.45rem clamp(0.55rem, 1.1vw, 1rem);
     border-radius: 624.9375rem;
     transition: opacity 0.2s ease, transform 0.1s ease;
     white-space: nowrap;
@@ -334,54 +346,61 @@ main {
 /* keyframes para animaciones globales */
 
 @keyframes techTitleIn {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(.875rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes techCardIn {
-  from {
-    opacity: 0;
-    transform: translateY(24px) scale(0.92);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(1.5rem) scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 @keyframes tabTitleIn {
-  from {
-    opacity: 0;
-    transform: translateY(-20%);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(-50%);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(-20%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+    }
 }
 
 @keyframes techStarPop {
-  from {
-    opacity: 0;
-    transform: scale(0) rotate(-20deg);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) rotate(0deg);
-  }
+    from {
+        opacity: 0;
+        transform: scale(0) rotate(-20deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
 }
 
 @keyframes techFloat {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-0.3125rem);
+    }
 }
