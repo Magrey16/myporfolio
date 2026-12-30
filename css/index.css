@@ -904,6 +904,9 @@ main,
   background-color: transparent;
   max-width: 100%;
   overflow-wrap: break-word;
+  color: var(--color-letras-button);
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .contact-form__button:hover {
