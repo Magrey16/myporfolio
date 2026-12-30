@@ -19,32 +19,41 @@
 
 <body>
 
+    <!-- Aqui empieza el fondo de flores -->
+
     <div class="flores-fondo">
-        <img src="assets/images/Star1.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tl-dark"
+        <img src="assets/images/star1.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tl-dark"
             data-speed="3.5">
-        <img src="assets/images/Star2.svg" loading="lazy" alt="Flor de fondo" class="flor flor--ml-light"
+        <img src="assets/images/star2.svg" loading="lazy" alt="Flor de fondo" class="flor flor--ml-light"
             data-speed="2">
-        <img src="assets/images/Star3.svg" loading="lazy" alt="Flor de fondo" class="flor flor--bl-soft"
+        <img src="assets/images/star3.svg" loading="lazy" alt="Flor de fondo" class="flor flor--bl-soft"
             data-speed="1.2">
-        <img src="assets/images/Star4.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tr-lightt"
+        <img src="assets/images/star4.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tr-lightt"
             data-speed="3.8">
-        <img src="assets/images/Star4.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tr-light"
+        <img src="assets/images/star4.svg" loading="lazy" alt="Flor de fondo" class="flor flor--tr-light"
             data-speed="3.8">
-        <img src="assets/images/Star5.svg" loading="lazy" alt="Flor de fondo" class="flor flor--mr-dark"
+        <img src="assets/images/star5.svg" loading="lazy" alt="Flor de fondo" class="flor flor--mr-dark"
             data-speed="1.5">
-        <img src="assets/images/Star6.svg" loading="lazy" alt="Flor de fondo" class="flor flor--br-soft"
+        <img src="assets/images/star6.svg" loading="lazy" alt="Flor de fondo" class="flor flor--br-soft"
             data-speed="2.5">
-        <img src="assets/images/Star6.svg" loading="lazy" alt="Flor de fondo" class="flor flor--br-softt"
+        <img src="assets/images/star6.svg" loading="lazy" alt="Flor de fondo" class="flor flor--br-softt"
             data-speed="2.5">
     </div>
 
+    <!-- Aqui empieza el header -->
+
     <header class="nav">
         <div class="nav__brand">
-            <img src="assets/images/flores1.png" alt="Logo" loading="lazy" class="nav__icon">
+            <picture>
+                <source srcset="assets/images/flores1.webp" type="image/webp">
+                <source srcset="assets/images/flores1.png" type="image/png">
+                <img src="assets/images/flores1.png" alt="Logo" loading="lazy" class="nav__icon">
+            </picture>
             <span class="nav__logo-text">MYPORFOLIOUX/UI</span>
         </div>
 
-        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" title="Abrir menú">
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            title="Abrir menú">
             <span class="nav__bar"></span>
             <span class="nav__bar"></span>
             <span class="nav__bar"></span>
@@ -65,11 +74,14 @@
                     <a href="tecnologia.html" class="nav__link" title="Ir a la página de tecnologías">TECNOLOGÍAS</a>
                 </li>
                 <li class="nav__item">
-                    <a href="contacto.html" class="nav__link nav__link--activo" title="Ir a la página de contacto">CONTACTO</a>
+                    <a href="contacto.html" class="nav__link nav__link--activo"
+                        title="Ir a la página de contacto">CONTACTO</a>
                 </li>
             </ul>
         </nav>
     </header>
+
+    <!-- Aqui empieza el main -->
 
     <main class="contact">
         <div class="card">
@@ -98,15 +110,18 @@
             </form>
         </div>
 
+
         <aside class="contact-map">
             <div class="contact-map__wrapper">
                 <iframe class="contact-map__iframe"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3169.8925970935047!2d-5.991180088453406!3d37.39237217196825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126c035971c2ab%3A0xeda713319b218290!2sC.%20Ni%C3%B1o%20Ricardo%2C%20Casco%20Antiguo%2C%2041003%20Sevilla!5e0!3m2!1ses-419!2ses!4v1794151952965!5m2!1ses-419!2ses"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101459.60380943022!2d-6.0376308326729795!3d37.3753420473282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126c1114be6291%3A0x34f018621cfe5648!2sSevilla!5e0!3m2!1ses-419!2ses!4v1798645728014!5m2!1ses-419!2ses"
                     title="Mapa de ubicación en Sevilla" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
             </div>
         </aside>
     </main>
+
+    <!-- Aqui empieza el footer -->
 
     <footer class="footer__papa">
         <span class="footer__title">ESTOY DISPONIBLE AHORA!!</span>
@@ -115,7 +130,8 @@
             <a href="https://www.instagram.com/magre.moth/" target="_blank" rel="noopener noreferrer"
                 title="Visitar mi perfil de Instagram">
                 <picture>
-                    <source srcset="assets/images/instagram.png" alt="instagram" class="icon-link">
+                    <source srcset="assets/images/instagram.webp" type="image/webp">
+                    <source srcset="assets/images/instagram.png" type="image/png">
                     <img src="assets/images/instagram.png" loading="lazy" alt="instagram" class="icon-link">
                 </picture>
             </a>
@@ -123,7 +139,8 @@
             <a href="https://www.linkedin.com/in/magreyt/" target="_blank" rel="noopener noreferrer"
                 title="Visitar mi perfil de LinkedIn">
                 <picture>
-                    <source srcset="assets/images/linkedin.png" alt="linkedin" class="icon-link">
+                    <source srcset="assets/images/linkedin.webp" type="image/webp">
+                    <source srcset="assets/images/linkedin.png" type="image/png">
                     <img src="assets/images/linkedin.png" loading="lazy" alt="linkedin" class="icon-link">
                 </picture>
             </a>
@@ -131,7 +148,8 @@
             <a href="https://www.behance.net/magreytousaintte" target="_blank" rel="noopener noreferrer"
                 title="Visitar mi portafolio en Behance">
                 <picture>
-                    <source srcset="assets/images/behance.png" alt="behance" class="icon-link">
+                    <source srcset="assets/images/behance.webp" type="image/webp">
+                    <source srcset="assets/images/behance.png" type="image/png">
                     <img src="assets/images/behance.png" loading="lazy" alt="behance" class="icon-link">
                 </picture>
             </a>

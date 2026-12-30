@@ -38,6 +38,7 @@ body {
     flex-direction: column;
     overflow-x: hidden;
     scrollbar-gutter: stable;
+    padding-top: 3.125rem;
 }
 
 main {
@@ -63,9 +64,11 @@ main {
     align-items: center;
     flex-wrap: nowrap;
     gap: 0.75rem;
-    position: sticky;
+    position: fixed;
     top: 0;
-    z-index: 70;
+    left: 0;
+    right: 0;
+    z-index: 90;
     background-color: var(--color-fondo);
 }
 
@@ -252,10 +255,9 @@ main {
 
 @media (max-width: 37.5rem) {
     .nav {
-        position: relative;
         justify-content: space-between;
         flex-wrap: nowrap;
-        z-index: 100;
+        z-index: 90;
     }
 
     .nav__toggle {
